@@ -14,7 +14,7 @@
     "test": "renovate-config-validator ./default.json --strict"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "renovate": "44.257.9"
+    "@biomejs/biome": "2.6.9",
+    "renovate": "44.262.1"
   }
 }
