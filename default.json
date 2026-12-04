@@ -7,8 +7,7 @@
     ":timezone(Asia/Tokyo)",
     ":pinAllExceptPeerDependencies",
     "group:allNonMajor",
-    "helpers:pinGitHubActionDigestsToSemver",
-    ":automergeMinor"
+    "helpers:pinGitHubActionDigestsToSemver"
   ],
   "rangeStrategy": "pin",
   "minimumReleaseAge": "7 days",
