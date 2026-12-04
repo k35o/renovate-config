@@ -5,6 +5,7 @@
     ":label(renovate)",
     ":reviewer(k35o)",
     ":timezone(Asia/Tokyo)",
+    "schedule:earlyMondays",
     ":pinAllExceptPeerDependencies",
     "group:allNonMajor",
     "helpers:pinGitHubActionDigestsToSemver"
