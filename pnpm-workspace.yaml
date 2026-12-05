@@ -10,3 +10,11 @@ blockExoticSubdeps: true
 minimumReleaseAge: 10080
 
 verifyDepsBeforeRun: install
+
+trustPolicy: no-downgrade
+
+# Published without provenance after earlier releases had it, so pnpm reads
+# them as trust downgrades. Pinned so a bump gets checked again.
+trustPolicyExclude:
+  - "@yarnpkg/libzip@3.2.2"
+  - "semver@6.3.1"
