@@ -3,7 +3,6 @@
   "extends": [
     "config:best-practices",
     ":label(renovate)",
-    ":reviewer(k35o)",
     ":timezone(Asia/Tokyo)",
     "schedule:earlyMondays",
     ":pinAllExceptPeerDependencies",
