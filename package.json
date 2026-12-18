@@ -11,7 +11,8 @@
   },
   "scripts": {
     "format": "biome check --write",
-    "test": "renovate-config-validator ./default.json --strict"
+    "test": "renovate-config-validator ./default.json --strict",
+    "check:fast": "biome ci && pnpm test"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
