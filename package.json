@@ -5,7 +5,7 @@
   "repository": "git@github.com:k35o/renovate-config.git",
   "author": "k35o <k8o@k8o.me>",
   "license": "MIT",
-  "packageManager": "pnpm@12.24.0",
+  "packageManager": "pnpm@12.30.1",
   "volta": {
     "node": "26.15.1"
   },
@@ -15,7 +15,7 @@
     "check:fast": "biome ci && pnpm test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
-    "renovate": "45.4.0"
+    "@biomejs/biome": "2.6.11",
+    "renovate": "45.43.5"
   }
 }
