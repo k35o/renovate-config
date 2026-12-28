@@ -15,6 +15,7 @@
   },
   "rangeStrategy": "pin",
   "minimumReleaseAge": "7 days",
+  "minimumReleaseAgePackageManagerSync": true,
   "vulnerabilityAlerts": {
     "enabled": true,
     "labels": [
