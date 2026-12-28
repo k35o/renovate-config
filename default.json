@@ -32,6 +32,15 @@
         "k35o/k8owl"
       ],
       "minimumReleaseAge": null
+    },
+    {
+      "description": "k8owl はこの label の付いた PR を自動でマージせず、持ち主の確認に回す",
+      "matchUpdateTypes": [
+        "major"
+      ],
+      "addLabels": [
+        "renovate:major"
+      ]
     }
   ]
 }
