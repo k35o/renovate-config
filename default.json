@@ -8,9 +8,6 @@
     "group:allNonMajor",
     "helpers:pinGitHubActionDigestsToSemver"
   ],
-  "schedule": [
-    "* * * * 1"
-  ],
   "lockFileMaintenance": {
     "schedule": [
       "* * * * 1"
