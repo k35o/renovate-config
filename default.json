@@ -4,11 +4,18 @@
     "config:best-practices",
     ":label(renovate)",
     ":timezone(Asia/Tokyo)",
-    "schedule:earlyMondays",
     ":pinAllExceptPeerDependencies",
     "group:allNonMajor",
     "helpers:pinGitHubActionDigestsToSemver"
   ],
+  "schedule": [
+    "* * * * 1"
+  ],
+  "lockFileMaintenance": {
+    "schedule": [
+      "* * * * 1"
+    ]
+  },
   "rangeStrategy": "pin",
   "minimumReleaseAge": "7 days",
   "vulnerabilityAlerts": {
