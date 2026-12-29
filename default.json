@@ -14,6 +14,7 @@
     ]
   },
   "rangeStrategy": "pin",
+  "rebaseWhen": "behind-base-branch",
   "minimumReleaseAge": "7 days",
   "minimumReleaseAgePackageManagerSync": true,
   "vulnerabilityAlerts": {
