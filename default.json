@@ -21,7 +21,8 @@
     "enabled": true,
     "labels": [
       "security"
-    ]
+    ],
+    "branchTopic": "{{#if (equals packageName 'vite-plus')}}{{{groupSlug}}}{{else}}{{{datasource}}}-{{{depNameSanitized}}}-vulnerability{{/if}}"
   },
   "osvVulnerabilityAlerts": true,
   "internalChecksFilter": "strict",
@@ -38,6 +39,16 @@
         "k35o/k8owl"
       ],
       "minimumReleaseAge": null
+    },
+    {
+      "description": "vite-plus は、vite の別名にする @voidzero-dev/vite-plus-core を 1 つの版に決めて依存するので、同じ PR で上げる。core は版番号の付け方が違うので、major で分けない。脆弱性の更新は groupName を外して別のブランチになるので、vulnerabilityAlerts の branchTopic がこの groupSlug を使う",
+      "matchPackageNames": [
+        "vite-plus",
+        "@voidzero-dev/vite-plus-core"
+      ],
+      "groupName": "vite-plus dependencies",
+      "groupSlug": "vite-plus-dependencies",
+      "separateMajorMinor": false
     },
     {
       "description": "k8owl はこの label の付いた PR を自動でマージせず、持ち主の確認に回す",
